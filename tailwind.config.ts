@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Playfair Display', 'serif'],
-        sans: ['Inter', 'sans-serif'],
+        display: ['Blauer Nue', 'serif'],
+        sans: ['Blauer Nue', 'Inter', 'sans-serif'],
       },
       colors: {
         navy: {

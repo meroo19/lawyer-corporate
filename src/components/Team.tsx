@@ -1,29 +1,36 @@
 import { useEffect, useRef, useState } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faChessKing } from "@fortawesome/free-regular-svg-icons";
+import { faChess, faChessBishop, faChessKnight } from "@fortawesome/free-solid-svg-icons";
 
 const team = [
   {
     name: "Sarah Mitchell",
+    icon: faChessKing,
     role: "Managing Partner",
     specialty: "Corporate M&A",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
+    image: encodeURI('/chess (1).png'),
   },
   {
     name: "James Crawford",
+    icon: faChess,
     role: "Senior Partner",
     specialty: "Litigation",
-    image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&h=400&fit=crop",
+    image: encodeURI('/chess (2).png'),
   },
   {
     name: "Emily Rodriguez",
+    icon: faChessBishop,
     role: "Partner",
     specialty: "Compliance",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
+    image: encodeURI('/chess (3).png'),
   },
   {
     name: "Michael Chen",
+    icon: faChessKnight,
     role: "Partner",
     specialty: "International Law",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
+    image: encodeURI('/chess (4).png'),
   },
 ];
 
@@ -49,7 +56,12 @@ const Team = () => {
   }, []);
 
   return (
-    <section id="team" ref={sectionRef} className="py-24 md:py-32 relative">
+    <section
+      id="team"
+      ref={sectionRef}
+      className="py-24 md:py-32 relative"
+      style={{ background: 'linear-gradient(90deg, #111638 60%, #585b73 100%)' }}
+    >
       <div className="container px-6 md:px-12 mx-auto">
         <div className="text-center mb-16 text-[#adb2ba]">
           <h2 className={`text-4xl md:text-5xl lg:text-6xl  font-bold mb-6 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
@@ -83,7 +95,10 @@ const Team = () => {
                 </div>
               </div>
               
-              <h3 className="text-xl font-semibold mb-1 text-[#adb2ba] transition-colors duration-300 group-hover:text-[#b8a991]">
+              <h3 className="flex items-center text-xl font-semibold mb-1 text-[#adb2ba] transition-colors duration-300 group-hover:text-[#b8a991]">
+                {member.icon && (
+                  <FontAwesomeIcon icon={member.icon} className="w-4 h-4 mr-2 text-[#adb2ba]  group-hover:text-[#b8a991]" />
+                )}
                 {member.name}
               </h3>
               <p className="text-[#b8a991] text-sm transition-all duration-300">{member.role}</p>

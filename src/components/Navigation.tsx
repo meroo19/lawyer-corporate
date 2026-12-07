@@ -27,7 +27,7 @@ const Navigation = () => {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-700 border-b border-border/10 ${isScrolled ? "shadow-lg border-border" : ""
         }`}
-      style={{ background: '#1d2256', transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }}
+      style={{ background: '#111638', transitionTimingFunction: 'cubic-bezier(0.22, 1, 0.36, 1)' }}
     >
       <div className="container px-6 md:px-12 mx-auto">
         <div className="flex items-center justify-between h-20">

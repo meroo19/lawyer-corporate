@@ -6,17 +6,18 @@ const Hero = () => {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Image background (load zoom-in) - place an image at `public/hero.jpeg` */}
       <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform animate-zoom-pulse"
-        style={{ backgroundImage: "url('/hero.jpeg')" }}
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat will-change-transform animate-zoom-only"
+        style={{ backgroundImage: "url('/wall 2.jpg')" }}
       />
 
       {/* Gradient tint + animated accent overlay for legibility (darker) */}
-      <div className="absolute inset-0 bg-gradient-to-br from-navy-dark/80 via-navy-medium/70 to-background/50" />
+      {/* <div className="absolute inset-0 bg-gradient-to-br from-navy-dark/90 via-navy-medium/85 to-background/75" /> */}
+      
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,hsl(214_95%_50%_/_0.22),transparent_50%)]" />
 
-      <div className="container relative z-10 px-6 md:px-12 mx-auto">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6 text-gray-200 animate-fade-in-up">
+      <div className="container relative  z-10 px-6 md:px-12 mx-auto">
+        <div className="max-w-4xl mx-auto  text-center">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold  mb-6 text-gray-200 animate-fade-in-up">
             Excellence in
             <span className="block bg-gradient-to-r from-primary to-accent bg-clip-text  text-gray-300">
               Corporate Law
